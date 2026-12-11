@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "camerayaw",
+    "name": "Camera Yaw",
+    "description": "Adds a keybind that instantly sets camera yaw to -45 degrees, preserving pitch.",
+    "version": "1.0",
+    "mcversion": "1.8.9",
+    "authorList": ["YourName"]
+  }
+]
