@@ -5,4 +5,4 @@ This mod sets your Camera Yaw to -45° South West & holds the D key on your Keyb
 
 𝗞𝗲𝘆 𝗯𝘆 𝗱𝗲𝗳𝗮𝘂𝗹𝘁 𝗶𝘀 𝘀𝗲𝘁 𝘁𝗼 𝗞. 𝗬𝗼𝘂 𝗰𝗮𝗻 𝗰𝗵𝗮𝗻𝗴𝗲 𝗶𝘁 𝘁𝗼 𝘆𝗼𝘂𝗿 𝗰𝗵𝗼𝗶𝗰𝗲 𝗶𝗻 𝗢𝗽𝘁𝗶𝗼𝗻𝘀.
 
-Mod link: https://github.com/StuckInSpaceXD/auto-45-strafe/releases/tag/v1.0
+Click [here](https://github.com/StuckInSpaceXD/auto-45-strafe/releases/tag/v1.0) for the link to the mod
