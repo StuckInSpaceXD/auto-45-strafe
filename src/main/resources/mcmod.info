@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "camerayaw",
+    "name": "Auto 45 Strafe",
+    "description": "Press K to snap your yaw to 45 degrees and hold the matching strafe key. Press Right Shift for the settings GUI (Left: -45 + D, Right: 45 + A).",
+    "version": "2.0",
+    "mcversion": "1.8.9",
+    "authorList": ["StuckInSpace"]
+  }
+]
